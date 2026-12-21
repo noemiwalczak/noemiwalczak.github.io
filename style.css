@@ -1,0 +1,54 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#494e52,#c9ced2);--head:light-dark(#3d4144,#eef0f2);--muted:light-dark(#7a8288,#8f979e);--rule:light-dark(#e3e6e8,#2b2f33);--link:light-dark(#2a87a6,#6cc3dd);--foot:light-dark(#f2f3f3,#1c1f23)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+*{box-sizing:border-box;min-width:0}
+html,body{min-height:100%}
+body{margin:0;display:flex;flex-direction:column;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
+a:hover{text-decoration-thickness:2px}
+a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
+
+/* Top navigation */
+header{border-bottom:1px solid var(--rule)}
+header nav{max-width:1080px;margin:0 auto;padding:20px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 34px}
+header a{color:var(--muted);text-decoration:none;font-size:18px;padding:6px 0}
+header a.home{color:var(--head);font-weight:700;margin-right:38px}
+header a:hover,header a[aria-current=page]{color:var(--head)}
+@media (max-width:480px){header nav{gap:4px 22px}header a.home{margin-right:6px}}
+
+/* Page body */
+main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:36px max(5vw,16px) 72px}
+h1{color:var(--head);font-size:clamp(28px,4vw,32px);line-height:1.1;font-weight:700;margin:0 0 14px}
+p{margin:0 0 18px}
+
+/* About page: photo beside the bio */
+.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start}
+.about figure{margin:0;padding:5px;border:1px solid var(--rule);background:var(--bg)}
+.about figure img{display:block;width:100%;height:auto}
+.about article{max-width:40rem}
+@media (max-width:720px){.about{grid-template-columns:minmax(0,1fr);gap:28px}.about figure{max-width:240px}}
+
+/* Research page */
+.prose{max-width:46rem}
+h2{color:var(--head);font-size:24px;line-height:1.25;font-weight:700;border-block:1px solid var(--rule);padding:8px 0;margin:36px 0 26px}
+.paper{margin-bottom:34px}
+.paper h3{color:var(--head);font-size:19px;line-height:1.35;font-weight:600;margin:0 0 4px}
+.paper h3 a{color:var(--link)}
+.paper .with{font-style:italic;color:var(--muted);margin:0 0 10px}
+.paper p{margin:0 0 10px}
+.meta{list-style:none;padding:0;margin:0;font-size:15px}
+.meta li{margin:0 0 4px}
+.meta b{color:var(--head);font-weight:600}
+
+/* Year column + entries with a vertical rule (Teaching, conferences) */
+.tl{display:grid;grid-template-columns:6.5rem minmax(0,1fr);column-gap:16px;margin:0 0 30px}
+.tl>*{margin:0;padding:3px 0}
+.tl h3,.tl .t{grid-column:2;padding-left:16px;border-left:1px solid var(--rule)}
+.tl h3{color:var(--head);font-size:17px;font-weight:600;line-height:1.5}
+.tl .y{grid-column:1;text-align:right;white-space:nowrap}
+.tl .t i{color:var(--muted)}
+@media (max-width:480px){.tl{grid-template-columns:5.2rem minmax(0,1fr);column-gap:10px}.tl h3,.tl .t{padding-left:10px}.tl .y{font-size:15px}}
+
+/* Footer */
+footer{background:var(--foot);border-top:1px solid var(--rule);color:var(--muted);font-size:13px;padding:26px max(2vw,16px)}
