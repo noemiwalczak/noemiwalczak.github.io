@@ -1,39 +1,21 @@
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#15171a);--ink:light-dark(#494e52,#c9ced2);--head:light-dark(#3d4144,#eef0f2);--muted:light-dark(#7a8288,#8f979e);--rule:light-dark(#e3e6e8,#2b2f33);--link:light-dark(#2a87a6,#6cc3dd);--foot:light-dark(#f2f3f3,#1c1f23)}
+/* Look A: classic, white with teal accents */
+:root{color-scheme:light dark;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--display:var(--sans);--title:var(--sans);
+--teal:light-dark(#0f766e,#2bb3a3);--bg:light-dark(#ffffff,#101a19);--ink:light-dark(#3e4a49,#c6d2d0);--head:light-dark(#0b4f4a,#e8f3f1);--muted:light-dark(#6a7978,#8fa3a0);--rule:light-dark(#d3e7e3,#24403c);--link:light-dark(#0f766e,#5ec9ba);--year:var(--ink);--tint:light-dark(#e9f4f2,#15241f);--band:light-dark(#e8f4f1,#14231f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 *{box-sizing:border-box;min-width:0}
-html,body{min-height:100%}
-body{margin:0;display:flex;flex-direction:column;min-height:100vh;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 var(--sans);overflow-x:clip}
 img{max-width:100%}
 a{color:var(--link);text-decoration-thickness:1px;text-underline-offset:3px}
 a:hover{text-decoration-thickness:2px}
-a:focus-visible{outline:2px solid var(--link);outline-offset:3px;border-radius:2px}
-
-/* Top navigation */
-header{border-bottom:1px solid var(--rule)}
-header nav{max-width:1080px;margin:0 auto;padding:20px max(5vw,16px);display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 34px}
-header a{color:var(--muted);text-decoration:none;font-size:18px;padding:6px 0}
-header a.home{color:var(--head);font-weight:700;margin-right:38px}
-header a:hover,header a[aria-current=page]{color:var(--head)}
-@media (max-width:480px){header nav{gap:4px 22px}header a.home{margin-right:6px}}
-
-/* Page body */
-main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:36px max(5vw,16px) 72px}
-h1{color:var(--head);font-size:clamp(28px,4vw,32px);line-height:1.1;font-weight:700;margin:0 0 14px}
+a:focus-visible{outline:2px solid currentColor;outline-offset:3px;border-radius:2px}
 p{margin:0 0 18px}
-
-/* About page: photo beside the bio */
-.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:40px;align-items:start}
-.about figure{margin:0;padding:5px;border:1px solid var(--rule);background:var(--bg)}
-.about figure img{display:block;width:100%;height:auto}
-.about article{max-width:40rem}
-@media (max-width:720px){.about{grid-template-columns:minmax(0,1fr);gap:28px}.about figure{max-width:240px}}
-
-/* Research page */
+h1{color:var(--head);font:700 clamp(28px,4vw,34px)/1.1 var(--display);margin:0 0 16px}
 .prose{max-width:46rem}
-h2{color:var(--head);font-size:24px;line-height:1.25;font-weight:700;border-block:1px solid var(--rule);padding:8px 0;margin:36px 0 26px}
+
+/* Papers */
 .paper{margin-bottom:34px}
-.paper h3{color:var(--head);font-size:19px;line-height:1.35;font-weight:600;margin:0 0 4px}
+.paper h3{color:var(--head);font:600 19px/1.35 var(--title);margin:0 0 4px}
 .paper h3 a{color:var(--link)}
 .paper .with{font-style:italic;color:var(--muted);margin:0 0 10px}
 .paper p{margin:0 0 10px}
@@ -44,11 +26,43 @@ h2{color:var(--head);font-size:24px;line-height:1.25;font-weight:700;border-bloc
 /* Year column + entries with a vertical rule (Teaching, conferences) */
 .tl{display:grid;grid-template-columns:6.5rem minmax(0,1fr);column-gap:16px;margin:0 0 30px}
 .tl>*{margin:0;padding:3px 0}
-.tl h3,.tl .t{grid-column:2;padding-left:16px;border-left:1px solid var(--rule)}
-.tl h3{color:var(--head);font-size:17px;font-weight:600;line-height:1.5}
-.tl .y{grid-column:1;text-align:right;white-space:nowrap}
-.tl .t i{color:var(--muted)}
+.tl h3,.tl .t{grid-column:2;padding-left:16px;border-left:2px solid var(--rule)}
+.tl h3{color:var(--head);font:600 17px/1.5 var(--title)}
+.tl .y{grid-column:1;text-align:right;white-space:nowrap;color:var(--year)}
 @media (max-width:480px){.tl{grid-template-columns:5.2rem minmax(0,1fr);column-gap:10px}.tl h3,.tl .t{padding-left:10px}.tl .y{font-size:15px}}
 
-/* Footer */
-footer{background:var(--foot);border-top:1px solid var(--rule);color:var(--muted);font-size:13px;padding:26px max(2vw,16px)}
+body{display:flex;flex-direction:column;min-height:100vh}
+
+/* Top navigation */
+header{border-top:5px solid var(--teal);border-bottom:1px solid var(--rule)}
+header nav{max-width:1080px;margin:0 auto;padding:18px max(5vw,16px) 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 34px}
+header a{color:var(--muted);text-decoration:none;font-size:18px;padding:6px 0 16px;border-bottom:3px solid transparent}
+header a.home{color:var(--head);font-weight:700;margin-right:38px}
+header a:hover{color:var(--head)}
+header a[aria-current=page]:not(.home){color:var(--head);border-bottom-color:var(--teal)}
+@media (max-width:560px){header nav{gap:0 22px;padding-top:14px}header a.home{flex-basis:100%;margin:0;padding-bottom:2px}header a{font-size:17px}}
+
+main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:40px max(5vw,16px) 72px}
+
+/* About page: photo beside the bio */
+.about{display:grid;grid-template-columns:minmax(0,300px) minmax(0,1fr);gap:44px;align-items:start}
+.about figure{margin:0;padding:6px;background:var(--tint);border-radius:4px}
+.about figure img{display:block;width:100%;height:auto;border-radius:2px}
+.about article{max-width:40rem}
+@media (max-width:720px){.about{grid-template-columns:minmax(0,1fr);gap:28px}.about figure{max-width:240px}}
+
+h2{color:var(--head);font-size:24px;line-height:1.25;font-weight:700;border-bottom:2px solid var(--teal);padding:0 0 6px;margin:40px 0 26px}
+
+footer{background:var(--tint);color:var(--muted);font-size:13px;padding:26px max(5vw,16px)}
+
+/* Research page: pale teal background */
+body.tint{background:var(--band)}
+body.tint header{background:var(--bg)}
+body.tint footer{border-top:1px solid var(--rule)}
+
+/* Photographs: square thumbnails, 3 per row (2 on phones) */
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.gallery a{display:block;overflow:hidden;background:var(--tint)}
+.gallery img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
+.gallery a:hover img{transform:scale(1.03)}
+@media (max-width:520px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}

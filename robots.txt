@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://noemiwalczak.github.io/sitemap.xml
