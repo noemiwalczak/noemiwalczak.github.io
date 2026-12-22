@@ -1,4 +1,5 @@
 /* Look A: classic, white with teal accents */
+@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=swap");
 :root{color-scheme:light dark;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--display:var(--sans);--title:var(--sans);
 --teal:light-dark(#0f766e,#2bb3a3);--bg:light-dark(#ffffff,#101a19);--ink:light-dark(#3e4a49,#c6d2d0);--head:light-dark(#0b4f4a,#e8f3f1);--muted:light-dark(#6a7978,#8fa3a0);--rule:light-dark(#d3e7e3,#24403c);--link:light-dark(#0f766e,#5ec9ba);--year:var(--ink);--tint:light-dark(#e9f4f2,#15241f);--band:light-dark(#e8f4f1,#14231f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -54,6 +55,11 @@ main{flex:1;width:100%;max-width:1080px;margin:0 auto;padding:40px max(5vw,16px)
 h2{color:var(--head);font-size:24px;line-height:1.25;font-weight:700;border-bottom:2px solid var(--teal);padding:0 0 6px;margin:40px 0 26px}
 
 footer{background:var(--tint);color:var(--muted);font-size:13px;padding:26px max(5vw,16px)}
+
+/* Titles: serif in dark teal, short teal underline under the page title */
+h1{font:600 clamp(32px,4.5vw,42px)/1.1 "Source Serif 4",Georgia,"Times New Roman",serif;color:var(--head);margin-bottom:24px}
+h1::after{content:"";display:block;width:56px;height:3px;background:var(--teal);border-radius:2px;margin-top:12px}
+h2{font:600 26px/1.2 "Source Serif 4",Georgia,"Times New Roman",serif;border-bottom:1px solid var(--rule);padding-bottom:8px}
 
 /* Research page: pale teal background */
 body.tint{background:var(--band)}
