@@ -15,11 +15,11 @@ h1{color:var(--head);font:700 clamp(28px,4vw,34px)/1.1 var(--display);margin:0 0
 .prose{max-width:46rem}
 
 /* Papers */
-.paper{margin-bottom:34px}
-.paper h3{color:var(--head);font:600 19px/1.35 var(--title);margin:0 0 4px}
+.paper{margin-bottom:28px}
+.paper h3{color:var(--head);font:600 17px/1.4 var(--title);margin:0 0 3px}
 .paper h3 a{color:var(--link)}
-.paper .with{font-style:italic;color:var(--muted);margin:0 0 10px}
-.paper p{margin:0 0 10px}
+.paper .with{font-style:italic;color:var(--muted);font-size:15px;margin:0 0 8px}
+.paper p{font-size:15px;line-height:1.6;margin:0 0 10px}
 .meta{list-style:none;padding:0;margin:0;font-size:15px}
 .meta li{margin:0 0 4px}
 .meta b{color:var(--head);font-weight:600}
