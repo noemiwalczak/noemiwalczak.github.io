@@ -67,8 +67,11 @@ body.tint header{background:var(--bg)}
 body.tint footer{border-top:1px solid var(--rule)}
 
 /* Photographs: square thumbnails, 3 per row (2 on phones) */
-.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px;margin-top:8px}
+.wide{max-width:none}
+/* Title kept for screen readers and Google, but not shown */
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.gallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:8px}
 .gallery a{display:block;overflow:hidden;background:var(--tint)}
 .gallery img{display:block;width:100%;aspect-ratio:1;object-fit:cover;transition:transform .3s}
 .gallery a:hover img{transform:scale(1.03)}
-@media (max-width:520px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:600px){.gallery{grid-template-columns:repeat(2,minmax(0,1fr))}}
