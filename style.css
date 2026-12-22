@@ -38,7 +38,7 @@ body{display:flex;flex-direction:column;min-height:100vh}
 header{border-top:5px solid var(--teal);border-bottom:1px solid var(--rule)}
 header nav{max-width:1080px;margin:0 auto;padding:18px max(5vw,16px) 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 34px}
 header a{color:var(--muted);text-decoration:none;font-size:18px;padding:6px 0 16px;border-bottom:3px solid transparent}
-header a.home{color:var(--head);font:400 34px/1 Cookie,"Brush Script MT",cursive;margin-right:38px;padding-bottom:12px}
+header a.home{color:var(--head);font:400 34px/1 Cookie,"Brush Script MT",cursive;margin-right:auto;padding-bottom:12px}
 header a:hover{color:var(--head)}
 header a[aria-current=page]:not(.home){color:var(--head);border-bottom-color:var(--teal)}
 @media (max-width:560px){header nav{gap:0 22px;padding-top:14px}header a.home{flex-basis:100%;margin:0;padding-bottom:2px}header a{font-size:17px}}
