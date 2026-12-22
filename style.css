@@ -1,5 +1,5 @@
 /* Look A: classic, white with teal accents */
-@import url("https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,600&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Cookie&family=Source+Serif+4:opsz,wght@8..60,600&display=swap");
 :root{color-scheme:light dark;--sans:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;--display:var(--sans);--title:var(--sans);
 --teal:light-dark(#0f766e,#2bb3a3);--bg:light-dark(#ffffff,#101a19);--ink:light-dark(#3e4a49,#c6d2d0);--head:light-dark(#0b4f4a,#e8f3f1);--muted:light-dark(#6a7978,#8fa3a0);--rule:light-dark(#d3e7e3,#24403c);--link:light-dark(#0f766e,#5ec9ba);--year:var(--ink);--tint:light-dark(#e9f4f2,#15241f);--band:light-dark(#e8f4f1,#14231f)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
@@ -38,7 +38,7 @@ body{display:flex;flex-direction:column;min-height:100vh}
 header{border-top:5px solid var(--teal);border-bottom:1px solid var(--rule)}
 header nav{max-width:1080px;margin:0 auto;padding:18px max(5vw,16px) 0;display:flex;flex-wrap:wrap;align-items:baseline;gap:0 34px}
 header a{color:var(--muted);text-decoration:none;font-size:18px;padding:6px 0 16px;border-bottom:3px solid transparent}
-header a.home{color:var(--head);font-weight:700;margin-right:38px}
+header a.home{color:var(--head);font:400 34px/1 Cookie,"Brush Script MT",cursive;margin-right:38px;padding-bottom:12px}
 header a:hover{color:var(--head)}
 header a[aria-current=page]:not(.home){color:var(--head);border-bottom-color:var(--teal)}
 @media (max-width:560px){header nav{gap:0 22px;padding-top:14px}header a.home{flex-basis:100%;margin:0;padding-bottom:2px}header a{font-size:17px}}
